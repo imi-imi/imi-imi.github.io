@@ -6,7 +6,7 @@
 <title>Mimi Dushikyan</title>
 <meta name="description" content="Projects by Mimi Dushikyan: PeekAProp, tidy and a 3D art portfolio.">
 <meta property="og:title" content="Mimi Dushikyan">
-<meta property="og:description" content="3D artist. I also make free tools for creatives.">
+<meta property="og:description" content="3D artist. These projects are portfolio pieces, created for personal use only.">
 <meta property="og:url" content="https://imi-imi.github.io/">
 <meta property="og:image" content="https://carbon-media.accelerator.net/0000000mXkn/3q9VkhWFXnefInpjkOlfCb;1181x630.png?auto=webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -33,6 +33,8 @@ h1,h2,p,ul{margin:0}
 .hero h1{font-weight:300;font-size:clamp(38px,6.4vw,84px);line-height:1.04;letter-spacing:-.02em}
 .hero p{font-size:clamp(18px,1.7vw,22px);margin-top:14px}
 .hero .btn{background:var(--red);color:#fff}
+
+.note{background:#120f10;padding:26px var(--pad);font-weight:500;font-size:clamp(17px,1.5vw,20px)}
 
 .proj{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);align-items:center;gap:clamp(28px,5vw,80px);padding:clamp(44px,6vw,96px) var(--pad)}
 .proj h2{font-weight:600;font-size:clamp(34px,4.2vw,56px);line-height:1.05;letter-spacing:-.025em}
@@ -69,19 +71,19 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
   <img class="logo" src="img/logo.png" alt="Mimis 3D Art" width="104" height="104" style="position:static;width:104px;height:104px;z-index:0">
   <div>
     <h1>Mimi Dushikyan</h1>
-    <p>3D artist. I also make free tools for creatives.</p>
+    <p>3D artist</p>
     <div class="go"><a class="btn" href="https://mimis3d.art">See my 3D portfolio</a></div>
   </div>
 </header>
 <main>
+  <p class="note">The projects on this page are portfolio pieces, created for personal use only.</p>
   <section class="proj peek">
     <div>
       <h2>PeekAProp</h2>
       <p>Show off your 3D props on your own website. Drop in a model, set up the look, and save it as one HTML file that opens online or offline.</p>
       <div class="go">
         <a class="btn" href="https://imi-imi.github.io/PeekAProp/">Open PeekAProp</a>
-        <a class="btn" href="https://imi-imi.github.io/PeekAProp/download.html">Download for offline</a>
-        <a href="https://github.com/imi-imi/PeekAProp#readme">Guide</a>
+        <a href="https://github.com/imi-imi/PeekAProp">View on GitHub</a>
       </div>
     </div>
     <a class="shot" href="https://imi-imi.github.io/PeekAProp/" tabindex="-1" aria-hidden="true"><img src="img/peekaprop.jpg" alt="" width="1280" height="720"></a>
@@ -91,9 +93,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
       <h2>tidy</h2>
       <p>Bulk rename files and folders, sort them into folders by name, and clear out duplicates. You see every change before it happens.</p>
       <div class="go">
-        <a class="btn" href="https://github.com/imi-imi/tidy/releases/latest/download/tidy.exe">Download for Windows</a>
-        <a class="btn" href="https://github.com/imi-imi/tidy/releases/latest/download/tidy.dmg">Download for Mac</a>
-        <a href="https://github.com/imi-imi/tidy#readme">Install help and guide</a>
+        <a class="btn" href="https://github.com/imi-imi/tidy">View on GitHub</a>
       </div>
     </div>
     <a class="shot" href="https://github.com/imi-imi/tidy" tabindex="-1" aria-hidden="true"><img src="img/tidy.png" alt="" width="1180" height="900"></a>
@@ -112,6 +112,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
 </footer>
 <script>
 {
+  // No download links on this page: extra projects link only to their live page or their repository.
   // New public repositories list themselves here. Add a name to `shown` once it has its own section above.
   const shown = ['peekaprop', 'tidy', 'imi-imi.github.io'];
   const el = (tag, text) => Object.assign(document.createElement(tag), { textContent: text });
@@ -121,7 +122,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
       const extra = repos.filter(r => !r.fork && !r.archived && !shown.includes(r.name.toLowerCase()));
       for (const r of extra) {
         const a = el('a', ''), li = el('li', '');
-        a.href = /^https?:\/\//.test(r.homepage || '') ? r.homepage : r.has_pages ? `https://imi-imi.github.io/${r.name}/` : r.html_url;
+        a.href = r.has_pages ? `https://imi-imi.github.io/${r.name}/` : r.html_url;
         a.append(el('b', r.name), el('span', r.description || ''));
         li.append(a);
         document.querySelector('#more ul').append(li);
