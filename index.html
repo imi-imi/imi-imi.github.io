@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mimi Dushikyan</title>
+<meta name="description" content="Projects by Mimi Dushikyan: PeekAProp, tidy and a 3D art portfolio.">
+<meta property="og:title" content="Mimi Dushikyan">
+<meta property="og:description" content="3D artist. I also make free tools for creatives.">
+<meta property="og:url" content="https://imi-imi.github.io/">
+<meta property="og:image" content="https://carbon-media.accelerator.net/0000000mXkn/3q9VkhWFXnefInpjkOlfCb;1181x630.png?auto=webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--night:#0b1020;--ink:#f4f0f1;--red:#e5143d;--pad:max(5vw,18px,(100vw - 1320px)/2)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#120f10;color:var(--ink);font:400 17px/1.55 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+h1,h2,p,ul{margin:0}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:99px;font-weight:600;font-size:16px;text-decoration:none}
+.btn:hover{filter:brightness(1.12)}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:28px}
+.go a:not(.btn){display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-underline-offset:5px;text-decoration-thickness:1px}
+.go a:not(.btn):hover{text-decoration-thickness:3px}
+
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:min(74vh,760px);display:flex;flex-direction:column;justify-content:space-between;gap:72px;padding:clamp(20px,3vw,36px) var(--pad) clamp(36px,5vw,68px);background:linear-gradient(#1b2a52,var(--night))}
+.hero>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0b102033 30%,#0b1020e6)}
+.hero h1{font-weight:300;font-size:clamp(38px,6.4vw,84px);line-height:1.04;letter-spacing:-.02em}
+.hero p{font-size:clamp(18px,1.7vw,22px);margin-top:14px}
+.hero .btn{background:var(--red);color:#fff}
+
+.proj{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);align-items:center;gap:clamp(28px,5vw,80px);padding:clamp(44px,6vw,96px) var(--pad)}
+.proj h2{font-weight:600;font-size:clamp(34px,4.2vw,56px);line-height:1.05;letter-spacing:-.025em}
+.proj p{margin-top:16px;max-width:34em}
+.proj .shot img{width:100%;height:auto;border-radius:10px;box-shadow:0 24px 60px #0006}
+.peek{background:#ff7a66;color:#260c07}
+.peek .btn{background:#260c07;color:#fff}
+.tidy{background:#1d4fd0;color:#fff}
+.tidy .btn{background:#fff;color:#12307f}
+.tidy .shot{order:-1}
+.tidy{grid-template-columns:minmax(0,8fr) minmax(0,5fr)}
+
+.more{padding:clamp(40px,5vw,72px) var(--pad)}
+.more h2{font-weight:300;font-size:clamp(28px,3vw,40px)}
+.more ul{list-style:none;padding:0;margin-top:20px}
+.more li a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4px 32px;padding:20px 0;border-top:1px solid #ffffff26;text-decoration:none}
+.more b{font-weight:600;font-size:20px;overflow-wrap:anywhere}
+.more a:hover b{text-decoration:underline;text-underline-offset:5px}
+[hidden]{display:none!important}
+
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 32px;padding:28px var(--pad);font-size:15px}
+footer nav{display:flex;flex-wrap:wrap;gap:0 24px}
+footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:5px}
+@media(max-width:820px){
+ .proj,.tidy{grid-template-columns:minmax(0,1fr)}
+ .tidy .shot{order:0}
+ .more li a{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="https://carbon-media.accelerator.net/0000000mXkn/l3qbup8ZzSRfgol5TU2QmD;1920x1080/frame(1)/quality(80).jpeg?auto=webp" alt="" onerror="this.remove()">
+  <img class="logo" src="img/logo.png" alt="Mimis 3D Art" width="104" height="104" style="position:static;width:104px;height:104px;z-index:0">
+  <div>
+    <h1>Mimi Dushikyan</h1>
+    <p>3D artist. I also make free tools for creatives.</p>
+    <div class="go"><a class="btn" href="https://mimis3d.art">See my 3D portfolio</a></div>
+  </div>
+</header>
+<main>
+  <section class="proj peek">
+    <div>
+      <h2>PeekAProp</h2>
+      <p>Show off your 3D props on your own website. Drop in a model, set up the look, and save it as one HTML file that opens online or offline.</p>
+      <div class="go">
+        <a class="btn" href="https://imi-imi.github.io/PeekAProp/">Open PeekAProp</a>
+        <a href="https://github.com/imi-imi/PeekAProp">Download and guide</a>
+      </div>
+    </div>
+    <a class="shot" href="https://imi-imi.github.io/PeekAProp/" tabindex="-1" aria-hidden="true"><img src="img/peekaprop.jpg" alt="" width="1280" height="720"></a>
+  </section>
+  <section class="proj tidy">
+    <div>
+      <h2>tidy</h2>
+      <p>Bulk rename files and folders, sort them into folders by name, and clear out duplicates. You see every change before it happens.</p>
+      <div class="go">
+        <a class="btn" href="https://github.com/imi-imi/tidy/releases/latest/download/tidy.exe">Download for Windows</a>
+        <a class="btn" href="https://github.com/imi-imi/tidy/releases/latest/download/tidy.dmg">Download for Mac</a>
+        <a href="https://github.com/imi-imi/tidy#readme">Install help and guide</a>
+      </div>
+    </div>
+    <a class="shot" href="https://github.com/imi-imi/tidy" tabindex="-1" aria-hidden="true"><img src="img/tidy.png" alt="" width="1180" height="900"></a>
+  </section>
+  <section class="more" id="more" hidden><h2>More projects</h2><ul></ul></section>
+</main>
+<footer>
+  <span>© Mimi Dushikyan</span>
+  <nav aria-label="Find me online">
+    <a href="https://mimis3d.art">Portfolio</a>
+    <a href="https://www.artstation.com/mimis3dart">ArtStation</a>
+    <a href="https://www.linkedin.com/in/mimis3dart">LinkedIn</a>
+    <a href="https://www.youtube.com/@mimis3dart">YouTube</a>
+    <a href="https://github.com/imi-imi">GitHub</a>
+  </nav>
+</footer>
+<script>
+{
+  // New public repositories list themselves here. Add a name to `shown` once it has its own section above.
+  const shown = ['peekaprop', 'tidy', 'imi-imi.github.io'];
+  const el = (tag, text) => Object.assign(document.createElement(tag), { textContent: text });
+  fetch('https://api.github.com/users/imi-imi/repos?per_page=100&sort=created')
+    .then(r => r.ok ? r.json() : [])
+    .then(repos => {
+      const extra = repos.filter(r => !r.fork && !r.archived && !shown.includes(r.name.toLowerCase()));
+      for (const r of extra) {
+        const a = el('a', ''), li = el('li', '');
+        a.href = /^https?:\/\//.test(r.homepage || '') ? r.homepage : r.has_pages ? `https://imi-imi.github.io/${r.name}/` : r.html_url;
+        a.append(el('b', r.name), el('span', r.description || ''));
+        li.append(a);
+        document.querySelector('#more ul').append(li);
+      }
+      document.querySelector('#more').hidden = !extra.length;
+    })
+    .catch(() => {}); // The two main projects still show without it.
+}
+</script>
+</body>
+</html>
