@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap">
 <style>
-:root{color-scheme:dark;--night:#0b1020;--ink:#f4f0f1;--pad:max(5vw,18px,(100vw - 1320px)/2)}
+:root{color-scheme:dark;--night:#0b1020;--ink:#f4f0f1;--red:#e5143d;--pad:max(5vw,18px,(100vw - 1320px)/2)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:#120f10;color:var(--ink);font:400 17px/1.55 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 a{color:inherit}
@@ -22,7 +22,7 @@ img{max-width:100%;display:block}
 h1,h2,p,ul{margin:0}
 :focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:99px;font-weight:600;font-size:16px;text-decoration:none}
-.btn:hover{filter:brightness(1.35)}
+.btn:hover{filter:brightness(1.12)}
 .go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:28px}
 .go a:not(.btn){display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-underline-offset:5px;text-decoration-thickness:1px}
 .go a:not(.btn):hover{text-decoration-thickness:3px}
@@ -32,7 +32,7 @@ h1,h2,p,ul{margin:0}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0b102033 30%,#0b1020e6)}
 .hero h1{font-weight:300;font-size:clamp(38px,6.4vw,84px);line-height:1.04;letter-spacing:-.02em}
 .hero p{font-size:clamp(18px,1.7vw,22px);margin-top:14px}
-.hero .btn{background:#8c1029;color:#fff}
+.hero .btn{background:var(--red);color:#fff}
 
 .proj{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);align-items:center;gap:clamp(28px,5vw,80px);padding:clamp(44px,6vw,96px) var(--pad)}
 .proj h2{font-weight:600;font-size:clamp(34px,4.2vw,56px);line-height:1.05;letter-spacing:-.025em}
@@ -41,10 +41,10 @@ h1,h2,p,ul{margin:0}
 .proj .shot img{width:100%;height:auto;border-radius:10px;box-shadow:0 24px 60px #0006}
 .peek{background:#161314;color:#e6dfe0}
 .peek h2{color:#f08a78}
-.peek .btn{background:#5a2a22;color:#fdf1ee}
+.peek .btn{background:#e58271;color:#260c07}
 .tidy{background:#121113;color:#e6dfe0}
 .tidy h2{color:#86a8f5}
-.tidy .btn{background:#22366f;color:#eef2fc}
+.tidy .btn{background:#7d9fee;color:#0c1a40}
 .tidy .shot{order:-1}
 .tidy{grid-template-columns:minmax(0,8fr) minmax(0,5fr)}
 
